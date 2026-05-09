@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    {
+      "id": "node1",
+      "zone": "zone/a",
+      "type": "climate"
+    },
+    {
+      "id": "node2",
+      "zone": "zone/b",
+      "type": "gas"
+    },
+    {
+      "id": "node3",
+      "zone": "zone/c",
+      "type": "control"
+    },
+    {
+      "id": "node4",
+      "zone": "zone/d",
+      "type": "light"
+    }
+  ]
+}

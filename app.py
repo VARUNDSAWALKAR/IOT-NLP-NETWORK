@@ -1,0 +1,1 @@
+print("NLP IoT Management System Started")
